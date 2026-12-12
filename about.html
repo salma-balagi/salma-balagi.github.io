@@ -110,14 +110,14 @@
       text-decoration: underline;
     }
 
-    main {
-      max-width: 700px;
-      padding: 40px 20px;
-      font-weight: 300;
-      font-size: 1rem;
-      line-height: 1.7;
-    }
-
+ main {
+  width: 100%;
+  max-width: 760px;
+  padding: 40px 30px;
+  font-weight: 300;
+  font-size: 17px;
+  line-height: 1.8;
+}
     h2 {
       font-size: 1.1rem;
       margin-top: 2.5rem;
@@ -137,36 +137,48 @@
       margin-bottom: 0.6rem;
     }
 
-    @media (max-width: 600px) {
-      .title-menu-container {
-        margin-top: 30px;
-        margin-bottom: 10px;
-      }
+   @media (max-width: 600px) {
 
-      .page-title,
-      .menu-icon {
-        font-size: 1.2rem;
-      }
+  header {
+    padding: 10px 15px;
+  }
 
-      .popup a {
-        font-size: 0.8rem;
-      }
+  .title-menu-container {
+    margin-top: 25px;
+    margin-bottom: 10px;
+  }
 
-      main {
-        font-size: 0.95rem;
-        padding: 30px 20px;
-      }
+  .page-title,
+  .menu-icon {
+    font-size: 1.2rem;
+  }
 
-      h2 {
-        font-size: 1rem;
-      }
-    }
-    .portrait {
-  width: 480px;
-  height: 530px;
-  object-fit: cover;
-  display: block;
-  margin: 35px auto 40px;
+  .popup a {
+    font-size: 0.8rem;
+  }
+
+  main {
+    width: 100%;
+    padding: 25px 22px;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .portrait {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto 30px;
+  }
+
+  h2 {
+    font-size: 1rem;
+    margin-top: 2rem;
+  }
+
+  li {
+    margin-bottom: 0.8rem;
+  }
 }
   </style>
 </head>
