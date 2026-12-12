@@ -110,13 +110,21 @@
       text-decoration: underline;
     }
 
- main {
+main {
   width: 100%;
-  max-width: 760px;
-  padding: 40px 30px;
+  max-width: 680px;
+  padding: 35px 25px;
   font-weight: 300;
-  font-size: 17px;
-  line-height: 1.8;
+  font-size: 15px;
+  line-height: 1.75;
+}
+    .portrait {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin: 25px auto 35px;
 }
     h2 {
       font-size: 1.1rem;
@@ -137,7 +145,7 @@
       margin-bottom: 0.6rem;
     }
 
-   @media (max-width: 600px) {
+  @media (max-width: 600px) {
 
   header {
     padding: 10px 15px;
@@ -159,6 +167,7 @@
 
   main {
     width: 100%;
+    max-width: 100%;
     padding: 25px 22px;
     font-size: 16px;
     line-height: 1.75;
@@ -179,6 +188,7 @@
   li {
     margin-bottom: 0.8rem;
   }
+}
 }
   </style>
 </head>
